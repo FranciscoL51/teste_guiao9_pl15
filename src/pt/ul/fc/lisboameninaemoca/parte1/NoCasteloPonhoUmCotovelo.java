@@ -50,10 +50,9 @@ public class NoCasteloPonhoUmCotovelo {
         // Este compasso de espera foi posto aqui para simular um
         // servidor lento. Remover quando os testes de carga acabarem.
         // Sem isso, o programa fica super lento...
-        long fim = System.nanoTime() + 5 * 1000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+    
             // espera ativa
-        }
+        
         LisboaMeninaEMocaMenina.lisboaMeninaEMocaMenina();
         LisboaMeninaEMocaMenina.daLuzQueOsMeusOlhosVeemTaoPura();
     }

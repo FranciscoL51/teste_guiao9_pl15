@@ -10,7 +10,7 @@ public class LisboaMeninaEMocaMenina2 {
     // esperaMs em ms; 0 desliga a espera.
     public static void daLuzQueOsMeusOlhosVeemTaoPura(long esperaMs) {
         System.out.println("Da luz que os meus olhos veem tão pura");
-        long fim = System.nanoTime() + esperaMs * 1_000_000L;
+        long fim = System.nanoTime()  * 1_000_000L;
         while (System.nanoTime() < fim) {
             // espera ativa
         }
@@ -23,7 +23,7 @@ public class LisboaMeninaEMocaMenina2 {
     public static void pregaoQueMeTrazAPortaTernura() {
         // Atencao: Sem argumentos, corre em modo lento, que é apenas para testes. Para correr a
         // sério, chamar com rapido = true.
-        pregaoQueMeTrazAPortaTernura(false);
+        pregaoQueMeTrazAPortaTernura();
     }
 
     public static void pregaoQueMeTrazAPortaTernura(boolean rapido) {
